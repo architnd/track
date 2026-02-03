@@ -1,7 +1,7 @@
 2/3/2026:
 DAA:
-lab-2,3
+lab-2,3 till tomorrow
 OOP:
-lab-2
+//lab-2
 PS:
-tut:2
+//tut:2
